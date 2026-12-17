@@ -58,6 +58,16 @@
   status = 200
 
 [[redirects]]
+  from = "/kids/christmas"
+  to = "/kids/christmas/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/kids/christmas/"
+  to = "/kids/christmas/index.html"
+  status = 200
+
+[[redirects]]
   from = "/kids/rewards"
   to = "/kids/rewards/index.html"
   status = 200
